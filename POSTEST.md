@@ -1,6 +1,6 @@
                                                _**C SHARP**_
 C# es un lenguaje de programación orientado a objetos elegante que permite a los desarrolladores construir una variedad de aplicaciones seguras y robustas que se ejecutan en .NET Framework.
-_**BASE DE DATOS**_
+ _**BASE DE DATOS  **_
 Es un conjunto de datos pertenecientes a un mismo contexto y almacenados sistemáticamente para su posterior uso.
 _**CONCURRENCIA **_
 Es la tendencia de las cosas a producirse al mismo tiempo en un sistema.
