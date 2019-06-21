@@ -9,6 +9,7 @@ Es una propiedad que permite que los objetos sean creados a partir de otros ya e
 _**POLIMORFISMO **_
 A la capacidad que tienen los objetos de una clase de responder al mismo mensaje o evento en función de los parámetros utilizados durante su invocación.
 _**DATAGRIDVIEW**_
+Con el DataGridView control, puede mostrar y editar datos tabulares desde muchos tipos diferentes de orígenes de datos.
 _**PROGRAMACIÓN ORIENTADO A OBJETOS**_
 Es un enfoque de programación que combina datos y acciones asociadas (métodos) en estructuras lógicas (objetos). 
 _**DLL**_
